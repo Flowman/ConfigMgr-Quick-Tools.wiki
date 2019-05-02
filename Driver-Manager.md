@@ -40,7 +40,7 @@ There are a couple of options on how to get the drivers for packages.
 
 ## Import Drivers
 
-After you have all your drivers sorted out it's time to use the Driver Package Importer to import your drivers into ConfigMgr.
+After you have all your drivers sorted out it's time to use the [Driver Package Importer](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Package-Importer) to import your drivers into ConfigMgr.
 
 ## Rebuild driver packages Catalogue
 
