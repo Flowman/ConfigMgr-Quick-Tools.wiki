@@ -1,6 +1,7 @@
 Driver Manager:
 
 * [Driver Grabber](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Grabber)
+* [Dell Driver Pack](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Driver-Pack)
 
 Tools:
 
