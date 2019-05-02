@@ -1,4 +1,4 @@
-This view connects to the remote device WMI and admin$ file share. If the WMI service is not started or a firewall rule blocks the connection, an RPC error will be displayed. Use the refresh button to update the view.
+NB! This view connects to the remote device WMI and admin$ file share. If the WMI service is not started or a firewall rule blocks the connection, an RPC error will be displayed. Use the refresh button to update the view.
 
 New tab in device properties to show client health for the resource. The start button will run ccmeval.exe on the selected device.
 
