@@ -18,11 +18,17 @@ To use Driver Package Manager, the correct file system folder structure needs to
 
 ![flat-structure](https://user-images.githubusercontent.com/212680/57058253-51f59080-6ce1-11e9-83cf-a9af7d41e62f.png)
 
+The code will split on the first '-' then use everything in front as the Vendor name and the rest as the package name.
+
 ### Legacy Structure
 
 `Drivers\Source\[Vendor]\[Model]\[OS]-[Architecture]\`
 
 ![legacy structure](https://user-images.githubusercontent.com/212680/57058218-11961280-6ce1-11e9-9392-c812967596ba.png)
+
+This will generate the following structure in ConfigMgr console.
+
+![legacy-configmgr](https://user-images.githubusercontent.com/212680/57058426-6d14d000-6ce2-11e9-9144-af0b160fd5ac.png)
 
 ## Get Drivers
 
