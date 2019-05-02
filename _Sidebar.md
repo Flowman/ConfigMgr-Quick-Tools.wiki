@@ -8,6 +8,7 @@ Device Properties:
 * [Client Health](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Client-Health)
 * [Software Updates](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates)
 * [Software Updates Compliance](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates-Compliance)
+* [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Dell-Warranty)
 
 Status Messages:
 
