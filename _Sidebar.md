@@ -4,5 +4,5 @@ Tools:
 
 Device Properties:
 
-* [Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Collection-View)
+* [Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Collections)
 * [Client Health](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Client-Health)
