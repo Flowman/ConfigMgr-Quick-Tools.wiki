@@ -22,6 +22,6 @@ This tools give a quick way of grabbing drivers from domain joined devices. This
 
 **NB!** Microsoft drivers are excluded. If you are trying to capture Surface drivers, use the built in ConfigMgr Surface patching instead.
 
-6. Click on Next repeatedly, and then click Close.
+6. Click on **Next** repeatedly, and then click **Close**.
 
 The captured drivers can now be imported with the Driver Package Manager.
