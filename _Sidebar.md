@@ -1,6 +1,7 @@
 Tools:
 
 * [Incremental Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Incremental-Collections)
+* [LAPS Password](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/LAPS-Password)
 
 Device Properties:
 
