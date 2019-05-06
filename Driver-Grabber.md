@@ -1,4 +1,4 @@
-This tools give a quick way of grabbing drivers from domain joined devices. This will not include all unnecessary file the vendor driver packages usually include to bloat the size of a driver package.
+This tools give a quick way of grabbing drivers from domain joined devices. This will not include all unnecessary file the vendor driver packages usually include to bloat the size of a driver package. Check the [prerequisites](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Manager#file-system-structure-prerequisites) before continuing.
 
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
 
