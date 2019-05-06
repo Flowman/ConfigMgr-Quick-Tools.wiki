@@ -17,6 +17,7 @@ Device Properties:
 * [Software Updates](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates)
 * [Software Updates Compliance](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates-Compliance)
 * [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Dell-Warranty)
+* [Maintenance Windows](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Maintenance-Windows)
 
 Status Messages:
 
