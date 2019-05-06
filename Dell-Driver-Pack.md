@@ -1,4 +1,4 @@
-This tools give a quick way of downloading Dell Driver Packages.
+This tools give a quick way of downloading Dell Driver Packages. Check the [prerequisites](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Manager#file-system-structure-prerequisites) before continuing.
 
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
 
