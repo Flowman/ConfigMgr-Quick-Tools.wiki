@@ -14,7 +14,7 @@ To use Driver Package Manager, the correct file system folder structure needs to
 
 ### Flat Structure
 
-`Drivers\Source\[Vendor]-[Model]-[OS]-[Architecture]\`
+`Drivers\Source\[Vendor]-[Package Name]\`
 
 ![flat-structure](https://user-images.githubusercontent.com/212680/57058253-51f59080-6ce1-11e9-83cf-a9af7d41e62f.png)
 
