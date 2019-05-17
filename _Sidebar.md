@@ -9,6 +9,7 @@ Tools:
 * [Client Actions](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Client-Actions)
 * [Incremental Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Incremental-Collections)
 * [LAPS Password](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/LAPS-Password)
+* [Client Cache](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Client-Cache)
 
 Device Properties:
 
