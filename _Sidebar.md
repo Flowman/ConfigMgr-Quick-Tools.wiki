@@ -11,6 +11,7 @@ Tools:
 * [LAPS Password](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/LAPS-Password)
 * [Client Cache](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Client-Cache)
 * [Collection Evaluation Statistics](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Collection-Evaluation-Statistics)
+* [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Dell-Warranty)
 
 Device Properties:
 
@@ -18,7 +19,6 @@ Device Properties:
 * [Client Health](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Client-Health)
 * [Software Updates](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates)
 * [Software Updates Compliance](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates-Compliance)
-* [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Dell-Warranty)
 * [Maintenance Windows](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Maintenance-Windows)
 
 Status Messages:
