@@ -1,5 +1,7 @@
 This tools give a quick way to import driver packages. Check the [prerequisites](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Manager#file-system-structure-prerequisites) before continuing.
 
+The speed of this tools come from that it only process the changes and not every driver on a import. The first full import will always be slow but all consecutive imports will be faster.
+
 ![driver-importer](https://user-images.githubusercontent.com/212680/57911175-9e33f980-78b9-11e9-8921-665c33758846.gif)
 
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
