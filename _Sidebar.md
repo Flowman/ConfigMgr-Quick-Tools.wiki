@@ -12,6 +12,7 @@ Tools:
 * [Client Cache](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Client-Cache)
 * [Collection Evaluation Statistics](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Collection-Evaluation-Statistics)
 * [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Warranty)
+* [Add Resources from list](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Resources-from-list)
 
 Device Properties:
 
