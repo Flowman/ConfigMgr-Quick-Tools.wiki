@@ -1,4 +1,4 @@
-NB! This view connects to the remote device WMI. If the WMI service is not started or a firewall rule blocks the connection, an RPC error will be displayed.
+**NB!** This view connects to the remote device WMI. If the WMI service is not started or a firewall rule blocks the connection, an RPC error will be displayed.
 
 This tools give a quick way of managing a device client cache.
 
