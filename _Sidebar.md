@@ -11,7 +11,7 @@ Tools:
 * [LAPS Password](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/LAPS-Password)
 * [Client Cache](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Client-Cache)
 * [Collection Evaluation Statistics](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Collection-Evaluation-Statistics)
-* [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Dell-Warranty)
+* [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Warranty)
 
 Device Properties:
 
