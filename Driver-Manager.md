@@ -37,6 +37,7 @@ There are a couple of options on how to get the drivers for packages.
 * Download from the Vendors website
 * [DriverGrabber](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Grabber)
 * [Dell Driver Pack downloader](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Driver-Pack)
+* [HP Driver Pack downloader](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/HP-Driver-Pack)
 
 ## Import Drivers
 
