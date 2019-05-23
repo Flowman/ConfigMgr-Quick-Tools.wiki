@@ -5,7 +5,7 @@ This tools give a quick way of downloading HP Driver Packages. Check the [prereq
 
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
 
-2. Click **Software Library**, click **Operating Systems**,  right click **Driver Packages**, and select **Quick Tools** -> **HPDriver Packs**.
+2. Click **Software Library**, click **Operating Systems**,  right click **Driver Packages**, and select **Quick Tools** -> **HP Driver Packs**.
 
 3. On the **General** page, select target **Operating System** and **Architecture**, and then click **Next**.
 
