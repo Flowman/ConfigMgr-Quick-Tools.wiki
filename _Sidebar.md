@@ -16,6 +16,8 @@ Tools:
 * [Collection Evaluation Statistics](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Collection-Evaluation-Statistics)
 * [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Warranty)
 * [Add Resources from list](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Resources-from-list)
+* [Add Device to Multiple Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Device-to-Multiple-Collections)
+
 
 Device Properties:
 
