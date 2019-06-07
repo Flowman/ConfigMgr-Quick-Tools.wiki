@@ -1,13 +1,13 @@
 This tools give a quick overview of all incremental collections in ConfigMgr and give the options to disable incremental updates on selected collections.
 
+![incremental-collections](https://user-images.githubusercontent.com/212680/59084554-40ca2000-892e-11e9-8e06-d16957600c42.gif)
+
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
 
 2. Click **Assets and Compliance**, right click **Device Collections**, and select **Quick Tools** -> **Incremental Collections**.
 
-![incremental](https://user-images.githubusercontent.com/212680/57052343-22329280-6cb9-11e9-9fd3-7d670b07dc6a.png)
-
 3. On the **Select Collections** page, select the collections to disabled incremental updates for, and then click **Next**.
-
-![incremental2](https://user-images.githubusercontent.com/212680/57052485-0bd90680-6cba-11e9-94d5-d0c3e2de9732.png)
+  
+**NB!** Use the **Find Query Collection** button to find collections with queries. If a collection does not have a query there is not really any point to have it as incremental. Best practise is to have as few as possible and question yourself does this collection really needs to update it content every 15 min? If not just use the regular daily schedule.
 
 4. Click on **Next** repeatedly, and then click **Close**.
