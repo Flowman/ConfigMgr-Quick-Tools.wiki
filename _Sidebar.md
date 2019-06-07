@@ -17,7 +17,7 @@ Tools:
 * [Dell Warranty](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Dell-Warranty)
 * [Add Resources from list](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Resources-from-list)
 * [Add Device to Multiple Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Device-to-Multiple-Collections)
-
+* [Delete Application Deployments](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Delete-Application-Deployments)
 
 Device Properties:
 
@@ -26,6 +26,9 @@ Device Properties:
 * [Software Updates](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates)
 * [Software Updates Compliance](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Device-Properties-Software-Updates-Compliance)
 * [Maintenance Windows](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Maintenance-Windows)
+* [Driver Compliance](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Driver-Compliance)
+
+
 
 Status Messages:
 
