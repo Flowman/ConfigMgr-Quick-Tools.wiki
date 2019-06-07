@@ -8,6 +8,6 @@ This tools give a quick overview of all incremental collections in ConfigMgr and
 
 3. On the **Select Collections** page, select the collections to disabled incremental updates for, and then click **Next**.
   
-**NB!** Use the **Find Query Collection** button to find collections with queries. If a collection does not have a query there is not really any point to have it as incremental. Best practise is to have as few as possible and question yourself does this collection really needs to update it content every 15 min? If not just use the regular daily schedule.
+**NB!** Use the **Find Query Collection** button to find collections with queries. If a collection does not have a query there is not really any point to have it as incremental. Best practise is to have as few as possible and question yourself does this collection really need to update it content every 15 min? If not just use the regular daily schedule.
 
 4. Click on **Next** repeatedly, and then click **Close**.
