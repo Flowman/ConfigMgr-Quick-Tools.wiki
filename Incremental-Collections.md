@@ -1,5 +1,7 @@
 This tools give a quick overview of all incremental collections in ConfigMgr and give the options to disable incremental updates on selected collections.
 
+I cannot emphasise the amount of clients I been to where it takes more than 20 minutes to add a device to a collections. The root cause is usually funky queries and way, way, way, way, (did I say way) to many incremental collections.
+
 ![incremental-collections](https://user-images.githubusercontent.com/212680/59084554-40ca2000-892e-11e9-8e06-d16957600c42.gif)
 
 1. Navigate to the **ConfigMgr Console**. If not already running, click Start, type **Configuration Manager Console**, and click the **Configuration Manager Console** icon.
