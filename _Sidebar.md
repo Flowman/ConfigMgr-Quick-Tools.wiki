@@ -18,6 +18,7 @@ Tools:
 * [Add Resources from list](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Resources-from-list)
 * [Add Device to Multiple Collections](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Add-Device-to-Multiple-Collections)
 * [Delete Application Deployments](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Delete-Application-Deployments)
+* [Clean Software Update Groups](https://github.com/Flowman/ConfigMgr-Quick-Tools/wiki/Clean-Software-Update-Groups)
 
 Device Properties:
 
